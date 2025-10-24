@@ -23,4 +23,4 @@ To use this Terraform configuration:
 2. Clone this repository to your local machine.
 3. Navigate to the cloned directory.
 4. Update the variables in `vars.tf` file as per your requirements.
-5. Initialize the Terraform configuration by running:
+5. Initialize the Terraform configuration by running::
